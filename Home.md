@@ -2,9 +2,9 @@
 > **yxt8.com**
 
 ### 最新网址：
-> https://a4.s5p0m.cc/
+> https://a6.s5p0m.cc/
 
-> https://a5.s5p0m.cc/
+> https://a7.s5p0m.cc/
 
 ### 最新网址发布页：
 > https://navyxt.b7r6p0.top/
